@@ -1,0 +1,25 @@
+nav{
+    text-align: center;
+    background-color: rgb(1, 1, 32);
+  
+}
+nav a{
+    color:white;
+    text-decoration:none
+}
+h1{
+    background-color: rgb(1, 1, 60);
+    color:white;
+}
+body{
+    color:rgb(6, 6, 116);  
+}
+
+form {
+    width: 350px;
+    margin:auto;
+    text-align: left;
+}
+form label {
+    width: 150px;
+}
